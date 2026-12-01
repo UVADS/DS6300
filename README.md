@@ -156,23 +156,17 @@
 
 - Reading: Harchol-Balter 18.1 - 18.8
 
-<u>Nov 23 2026</u>: Sub-Gaussian and sub-exponential random variables
+<u>Nov 23 2026</u>: Sub-Gaussian random variables
 
 - [HW 10 assigned](https://canvas.its.virginia.edu/courses/181212/files/folder/Homework/HW10?preview=21778851) (due 12/02/2026 at 9:30 am)
 
 <u>Nov 25 2026</u>: Thanksgiving recess (no class)
 
-[//]: # <u>Nov 30 2026</u>:
+<u>Nov 30 2026</u>: Sub-exponential random variables
 
-[//]: # <u>Dec 02 2026</u>:
+<u>Dec 02 2026</u>: Johnson-Lindenstrauss embedding
 
-<u>Dec 07 2026</u>: (last class meeting)
-
-[//]: # <u>Dec 09 2026</u>:
-
-[//]: # <u>Dec 14 2026</u>:
-
-[//]: # <u>Dec 16 2026</u>:
+<u>Dec 07 2026</u>: Course / final exam review (last class meeting)
 
 <u>Dec 18 2026</u>: Final exam 2:00 pm - 5:00 pm
 
